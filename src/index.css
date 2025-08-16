@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 16px;
+  text-transform: uppercase;
+  font-weight: 300;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body {
+  width: 100%;
+  width: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-lateral {
+  width: 300px;
+  height: 100vh;
+  outline: 1px solid black;
+  background-color: antiquewhite;
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.seccion-cards {
+  outline: 1px solid black;
+  width: 1235px;
+  height: 80vh;
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-color: bisque;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.seccion-card {
+  width: 25%;
+  height: 400px;
+  outline: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.seccion-card p {
+  width: 100%;
+  height: 60%;
+  background-color: rgb(250, 217, 158);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: solid black 1px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.seccion-card h1 {
+  width: 100%;
+  height: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border: solid black 1px;
+  background-color: white;
+}
+
+.footer-principal {
+  height: 19.8vh;
+  width: 1235px;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: #e6dfdb;
+}
